@@ -15,7 +15,7 @@ client = Groq(api_key=GROQ_API_KEY)
 
 # General LLM agent
 
-def run_agent(prompt: str, model: str = "llama-3.1-8b-instant") -> str:
+def run_agent(prompt: str, model: str = "openai/gpt-oss-120b") -> str:
     try:
         response = client.chat.completions.create(
             model=model,
